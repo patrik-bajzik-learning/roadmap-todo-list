@@ -92,6 +92,20 @@ The original implementation and Git history are retained.
 Dependencies and deployment configurations are not actively
 maintained. The application is not intended for production use.
 
+## Historical Variants
+
+This repository preserves two independently developed
+implementations of the original Roadmap.sh assignment:
+
+- `main`: The original standalone application with a more
+  extensive frontend implementation.
+- [`legacy-monorepo`](../../tree/legacy-monorepo): An alternative
+  implementation recovered from the historical backend monorepo,
+  including backend refactoring and test infrastructure.
+
+Both histories are preserved separately and intentionally
+remain unmerged.
+
 ## Author
 
 Patrik Bajzik
